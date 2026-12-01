@@ -1,8 +1,8 @@
 {
  "mf_aycicek_1": {
-  "brand": "Turna",
-  "product_id": "1F5L",
-  "title": "Turna Ayçiçek Yağı 5 Lt"
+  "brand": "Biryağ",
+  "product_id": "16E9",
+  "title": "Biryağ Ayçiçek Yağı 1 Lt"
  },
  "mf_aycicek_2": {
   "brand": "Biryağ",
@@ -20,9 +20,9 @@
   "title": "Carrefour Olgunlaştırılmış Beyaz Peynir 600 Gr"
  },
  "mf_bulasik": {
-  "brand": "Desto",
-  "product_id": "035S",
-  "title": "Desto Sıvı Bulaşık Deterjanı 750 Ml"
+  "brand": "Carrefour",
+  "product_id": "0FPD",
+  "title": "Carrefour Elma Kokulu Bulaşık Deterjanı 750 Ml"
  },
  "mf_camasir_suyu": {
   "brand": "Ace",
@@ -35,9 +35,9 @@
   "title": "Lipton Earl Grey Dökme Çay 1 Kg"
  },
  "mf_cay_2": {
-  "brand": "Berk",
-  "product_id": "01KL",
-  "title": "Berk Filiz Siyah Çay 500 Gr"
+  "brand": "Güzel Çay",
+  "product_id": "0AN9",
+  "title": "Güzel Çay Bergamot Aromalı Siyah Çay 500 Gr"
  },
  "mf_dana_kiyma": {
   "brand": "Kombinet",
@@ -55,9 +55,9 @@
   "title": "Uninote Smart A4 60 Yaprak Kareli Dikişli PP Kapak Defter 1 Adet"
  },
  "mf_deterjan_toz": {
-  "brand": "Alo",
-  "product_id": "037P",
-  "title": "Alo Beyazlar Ve Renkliler Toz Deterjan 6 Kg"
+  "brand": "Bingo",
+  "product_id": "1Z0W",
+  "title": "Bingo Toz Deterjan 6 Kg"
  },
  "mf_dis_macunu": {
   "brand": "Sensodyne",
@@ -130,9 +130,9 @@
   "title": "Reis Osmancık Pirinç 1 Kg"
  },
  "mf_sabun": {
-  "brand": "Senfoni",
-  "product_id": "1BE3",
-  "title": "Senfoni Sıvı Sabun 4 Lt"
+  "brand": "Elit",
+  "product_id": "0H73",
+  "title": "Elit Okyanus Sıvı Sabun 4 Lt"
  },
  "mf_sampuan": {
   "brand": "Blendax",
@@ -140,9 +140,9 @@
   "title": "Blendax Şampuan 500 Ml"
  },
  "mf_seker_1": {
-  "brand": "Markasız",
-  "product_id": "04GE",
-  "title": "Toz Şeker 1 Kg"
+  "brand": "Türkşeker",
+  "product_id": "11Q2",
+  "title": "Türkşeker Toz Şeker 1 Kg"
  },
  "mf_seker_2": {
   "brand": "Balküpü",
@@ -160,24 +160,24 @@
   "title": "Sütaş %3,5 Tam Yağlı Süt 1 Lt"
  },
  "mf_sut_2": {
-  "brand": "Dost",
-  "product_id": "00DR",
-  "title": "Dost Günlük Pastörize Süt 1 Lt"
+  "brand": "Sek",
+  "product_id": "0KT6",
+  "title": "Sek Çiftlik Yeni Nesil Günlük Tam Yağlı Süt 1 Lt"
  },
  "mf_tavuk_but": {
-  "brand": "Markasız",
-  "product_id": "01HL",
-  "title": "Taze Piliç But İncik 1 Kg"
+  "brand": "Keskinoğlu",
+  "product_id": "1LAG",
+  "title": "Keskinoğlu Piliç But Pirzola 1 Kg"
  },
  "mf_tavuk_butun": {
-  "brand": "Erpiliç",
-  "product_id": "1FUK",
-  "title": "Erpiliç Donuk Bütün Piliç 1 Kg"
+  "brand": "Lezita",
+  "product_id": "0G6D",
+  "title": "Lezita Taze Poşetli Bütün Piliç 1 Kg"
  },
  "mf_tavuk_gogus": {
-  "brand": "Tazem",
-  "product_id": "07C8",
-  "title": "Tazem Piliç Bütün Göğüs 1 Kg"
+  "brand": "Keskinoğlu",
+  "product_id": "1FAL",
+  "title": "Keskinoğlu Piliç Göğüs Fileto MAP 1 Kg"
  },
  "mf_tuvalet_kagidi": {
   "brand": "Papia",
