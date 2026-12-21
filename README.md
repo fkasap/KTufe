@@ -106,13 +106,13 @@ eğitim gibi bu kalemler ay içinde değişmediği için günlük çekimde canl�
 
 
 <!-- OZET:BASLA -->
-# KTüfe haftalık özet — 14.12.2026
+# KTüfe haftalık özet — 21.12.2026
 
 | Bölge              | Son 7 gün   | 2026-12 ay-içi   | Yıllık        |
 |:-------------------|:------------|:-----------------|:--------------|
-| İstanbul           | +0.27%      | +1.15%           | 12 ay dolmadı |
-| Ankara             | +0.27%      | +1.15%           | 12 ay dolmadı |
-| Türkiye (birleşik) | +0.27%      | +1.15%           | 12 ay dolmadı |
+| İstanbul           | +1.48%      | +1.37%           | 12 ay dolmadı |
+| Ankara             | +1.48%      | +1.37%           | 12 ay dolmadı |
+| Türkiye (birleşik) | +1.48%      | +1.37%           | 12 ay dolmadı |
 
 - Kapsam (bugün fiyatlanan SKU): {'ankara': 103, 'istanbul': 103}
 - Ağırlık kaynağı: {'tuik_duzey5': 38, 'tuik_anagrup_artik': 9}
@@ -122,14 +122,14 @@ eğitim gibi bu kalemler ay içinde değişmediği için günlük çekimde canl�
 
 |   item |   agirlik_% |   degisim_% |   katki_puan |
 |-------:|------------:|------------:|-------------:|
-|  01260 |        0.52 |       94.53 |         0.49 |
-|  01172 |        1.33 |       28.76 |         0.38 |
-|  01145 |        1.5  |       14.61 |         0.22 |
-|  13120 |        1.22 |       12.25 |         0.15 |
-|  01141 |        0.52 |       26.87 |         0.14 |
-|  07222 |        1.24 |        3.03 |         0.04 |
-|  01163 |        0.51 |        0.77 |         0    |
-|  01230 |        0.71 |        0    |         0    |
+|  01230 |        0.71 |       73.21 |         0.52 |
+|  01122 |        3.67 |        8.76 |         0.32 |
+|  03121 |        3.5  |        7.7  |         0.27 |
+|  01172 |        1.33 |       16.52 |         0.22 |
+|  05611 |        0.84 |        8.1  |         0.07 |
+|  03211 |        0.6  |       10.06 |         0.06 |
+|  01148 |        0.6  |        9.61 |         0.06 |
+|  13120 |        1.22 |        4.47 |         0.05 |
 
 _Yöntem: SKU→madde Jevons, madde→manşet zincirleme Laspeyres (TÜİK 2026 ağırlıkları;
 madde ağırlığı = alt sınıf ağırlığının eşit payı), aylık okuma = ayın ilk 24 gününün
