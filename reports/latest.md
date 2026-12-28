@@ -1,12 +1,12 @@
-# KTüfe haftalık özet — 21.12.2026
+# KTüfe haftalık özet — 28.12.2026
 
 | Bölge              | Son 7 gün   | 2026-12 ay-içi   | Yıllık        |
 |:-------------------|:------------|:-----------------|:--------------|
-| İstanbul           | +1.48%      | +1.37%           | 12 ay dolmadı |
-| Ankara             | +1.48%      | +1.37%           | 12 ay dolmadı |
-| Türkiye (birleşik) | +1.48%      | +1.37%           | 12 ay dolmadı |
+| İstanbul           | -1.11%      | +1.38%           | 12 ay dolmadı |
+| Ankara             | -1.11%      | +1.39%           | 12 ay dolmadı |
+| Türkiye (birleşik) | -1.11%      | +1.38%           | 12 ay dolmadı |
 
-- Kapsam (bugün fiyatlanan SKU): {'ankara': 103, 'istanbul': 103}
+- Kapsam (bugün fiyatlanan SKU): {'ankara': 102, 'istanbul': 102}
 - Ağırlık kaynağı: {'tuik_duzey5': 38, 'tuik_anagrup_artik': 9}
 - Türkiye birleşimi payları: {'istanbul': 0.7, 'ankara': 0.3}
 
@@ -14,14 +14,14 @@
 
 |   item |   agirlik_% |   degisim_% |   katki_puan |
 |-------:|------------:|------------:|-------------:|
-|  01230 |        0.71 |       73.21 |         0.52 |
-|  01122 |        3.67 |        8.76 |         0.32 |
-|  03121 |        3.5  |        7.7  |         0.27 |
-|  01172 |        1.33 |       16.52 |         0.22 |
-|  05611 |        0.84 |        8.1  |         0.07 |
-|  03211 |        0.6  |       10.06 |         0.06 |
-|  01148 |        0.6  |        9.61 |         0.06 |
-|  13120 |        1.22 |        4.47 |         0.05 |
+|  01172 |        1.33 |        4.02 |         0.05 |
+|  07221 |        1.39 |        3.72 |         0.05 |
+|  01125 |        0.24 |       18.48 |         0.04 |
+|  07222 |        1.24 |        3.2  |         0.04 |
+|  01148 |        0.6  |        4.69 |         0.03 |
+|  01163 |        0.51 |        4.3  |         0.02 |
+|  01113 |        3.39 |        0    |         0    |
+|  01260 |        0.52 |        0    |         0    |
 
 _Yöntem: SKU→madde Jevons, madde→manşet zincirleme Laspeyres (TÜİK 2026 ağırlıkları;
 madde ağırlığı = alt sınıf ağırlığının eşit payı), aylık okuma = ayın ilk 24 gününün
